@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+# Arduino build output
+build/
+*.bin
+*.elf
+# Office lock files
+~$*
+# Exported readings
+*.csv
